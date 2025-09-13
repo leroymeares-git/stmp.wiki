@@ -1,8 +1,6 @@
 Welcome to the stmp wiki!
 
-- display playlist and select tab after load
-- implement next playlist command
-- implement previous song
+- implement previous song (clears queue)
 
 
 Change playlist tab to split into two and show two images
